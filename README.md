@@ -52,3 +52,12 @@ Both are mathematically equivalent, but the logits version is **more stable** fo
 ### In practice, add normalization before or after activation, if added before activation, since your mean is 0, half of your input will be negative and hence be killed by avtivation and that's why you need to learn the scaling and shifting paramters. However, this generally works slightly better.
 ### In practice, start with LayerNorm, then GroupNorm, then BatchNorm.
 ### Normalization + Residuals connections fix vanishing activation and gradients.
+
+
+
+ # Transformers
+ | Setting        | What to do                                   |
+| -------------- | -------------------------------------------- |
+| Single-head    | Use $d_k = d_v = d_{\text{model}}$           |
+| Multi-head (h) | Use $d_k = d_v = \frac{d_{\text{model}}}{h}$ |
+
