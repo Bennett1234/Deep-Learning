@@ -37,7 +37,7 @@ Both are mathematically equivalent, but the logits version is **more stable** fo
 ### Avoid sigmoid since it saturates on both end and gradient becomes 0. Try ReLU with careful initialization and small learnni rate, if it fails try Leaky Relu. Use GeLU for saphisticated models.
 
 ## :palm_tree: Output representation.
-### Deep network always output real values, output transformation converts them into what we want, train the network without output transformation.
+### Deep network always output real values, output transformation converts them into what we want, train the network without output transformation, becasue lots of them are non-differentiable.
 
 ## 🌴 Reduce SGD variance
 ### Converge faster with smaller variance
