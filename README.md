@@ -2,6 +2,12 @@
 
 Https://ut.philkr.net/deeplearning/
 
+Gatech CS-7643 Deep Learning
+
+## Softmax and Logits
+The sigmoid for two class is a special form of softmax
+Sigmoid turn logits to probability and logit functionn turn probability to logits
+
 ## :palm_tree: Binary Cross-Entropy With Logits
 
 In binary classification tasks, there are two common versions of binary cross-entropy (BCE) loss:
