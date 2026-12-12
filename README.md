@@ -7,6 +7,7 @@ Gatech CS-7643 Deep Learning
 ## Softmax and Logits
 The sigmoid for two class is a special form of softmax
 Sigmoid turn logits to probability and logit functionn turn probability to logits
+If we use softmax function to convert scores to probabilities the right loss function to use is cross entropy (classificationn)
 
 ## :palm_tree: Binary Cross-Entropy With Logits
 
